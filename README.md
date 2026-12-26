@@ -6,7 +6,7 @@
  <h1>Júnior Roberto dos Santos</h1>
   </div>
 
-<div align="center"> >
+<div align="center"> 
 <a href="https://www.linkedin.com/in/junior-roberto-/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
  </div>
 
