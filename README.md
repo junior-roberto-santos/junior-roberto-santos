@@ -10,9 +10,6 @@
 <a href="https://www.linkedin.com/in/junior-roberto-/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
  </div>
 
- <div align="left">
-<a href = "mailto:juninskt8@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- </div>
 
 
  ### Main Skills:
@@ -41,6 +38,13 @@
  ![NODEJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
  ![REACT](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
  ![REACTNATIVE](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+
+ ### Email:
+ 
+ <div align="left">
+<a href = "mailto:juninskt8@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+ </div>
 <!--
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
