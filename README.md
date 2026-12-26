@@ -4,8 +4,7 @@
 
 <div align="center">  
   <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=junior-roberto-santos&show_icons=true&count_private=true&hide_border=true&title_color=6959CD&icon_color=FFA500&text_color=c9d1d9&bg_color=0d1117" alt="Júnior Roberto dos Santos" /> 
-   <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=junior-roberto-santos&layout=compact&hide_border=true&title_color=6959CD&text_color=ff91a4&bg_color=0d1117" />
-</div>
+  </div>
 
 <div align="center">
 <a href = "mailto:juninskt8@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
