@@ -3,7 +3,7 @@
 
 
 <div align="center">  
-  < alt="Júnior Roberto dos Santos" /> 
+ <h1>Júnior Roberto dos Santos</h1>
   </div>
 
 <div align="center">
